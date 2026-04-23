@@ -1,0 +1,36 @@
+{
+  "name": "xxxstripper",
+  "version": "0.1.1",
+  "description": "Strip image metadata locally in the browser or from the terminal.",
+  "type": "module",
+  "bin": {
+    "stripper": "./bin/stripper.js"
+  },
+  "exports": {
+    ".": "./stripper-node.js",
+    "./browser": "./stripper.js"
+  },
+  "files": [
+    "assets/",
+    "bin/",
+    "icon.svg",
+    "index.html",
+    "pinokio.json",
+    "README.md",
+    "stripper.js",
+    "stripper-node.js"
+  ],
+  "engines": {
+    "node": ">=18.17"
+  },
+  "keywords": [
+    "cli",
+    "exif",
+    "image",
+    "metadata",
+    "privacy"
+  ],
+  "dependencies": {
+    "sharp": "^0.34.5"
+  }
+}

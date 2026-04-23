@@ -1,0 +1,8 @@
+{
+  "title": "Stripper",
+  "description": "Strip image metadata locally in the browser.",
+  "icon": "icon.svg",
+  "plugin": {
+    "menu": []
+  }
+}
